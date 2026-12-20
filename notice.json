@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "id": 6,
-  "title": "Share Your Feedback for Ultra TTS!",
-  "message": "Found any bugs, facing issues with a feature, or want to request a new one? Please share your feedback! Your feedback is very valuable to us and helps make Ultra TTS even better. Planning for the next update is already underway, and Ultra TTS v1.8 is coming soon—so stay tuned! Don't forget to join our YouTube and Telegram channels as well.",
-  "action_text": "Give Feedback",
-  "action_url": "https://wa.me/919234007241"
+  "id": 7,
+  "title": "New App Launch: GK Learning by Tech Learning!",
+  "message": "Presenting GK Learning, a brand-new and exciting application by the Tech Learning team! Designed with a clean, user-friendly interface, this app brings you a vast collection of General Knowledge (GK) questions along with many smart and engaging features to boost your learning. Watch the full tutorial video now to explore its interface, discover all the features, learn how to use it, and find out where to download it!",
+  "action_text": "Watch Video",
+  "action_url": "https://youtu.be/xNyRFcRk9PI"
 }
