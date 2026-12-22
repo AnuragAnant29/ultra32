@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "id": 7,
-  "title": "New App Launch: GK Learning by Tech Learning!",
-  "message": "Presenting GK Learning, a brand-new and exciting application by the Tech Learning team! Designed with a clean, user-friendly interface, this app brings you a vast collection of General Knowledge (GK) questions along with many smart and engaging features to boost your learning. Watch the full tutorial video now to explore its interface, discover all the features, learn how to use it, and find out where to download it!",
-  "action_text": "Watch Video",
-  "action_url": "https://youtu.be/xNyRFcRk9PI"
+  "id": 8,
+  "title": "Ultra TTS v1.8 is Now Live!",
+  "message": "Ultra TTS Version 1.8 has officially launched with exciting new features and major improvements! If you haven't updated yet, update Ultra TTS to v1.8 right now. The complete tutorial video has also been uploaded to the Tech Learning for Blind YouTube channel—watch it now to learn about all the new features. (Note: The tutorial is in Hindi language.)",
+  "action_text": "Watch Now",
+  "action_url": "https://youtu.be/cDLFCvfAEEk?si=FVyIyLgPOWRMfGgr"
 }
