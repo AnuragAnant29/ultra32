@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "id": 8,
-  "title": "Ultra TTS v1.8 is Now Live!",
-  "message": "Ultra TTS Version 1.8 has officially launched with exciting new features and major improvements! If you haven't updated yet, update Ultra TTS to v1.8 right now. The complete tutorial video has also been uploaded to the Tech Learning for Blind YouTube channel—watch it now to learn about all the new features. (Note: The tutorial is in Hindi language.)",
-  "action_text": "Watch Now",
-  "action_url": "https://youtu.be/cDLFCvfAEEk?si=FVyIyLgPOWRMfGgr"
+  "id": 9,
+  "title": "Ultra TTS v1.8.1 Minor Update is Out!",
+  "message": "A minor update for Ultra TTS (Version 1.8.1) is now available with important fixes and stability improvements. Please tap the 'Check for Update' button in the app to download and install the latest version. Join our Telegram channel to stay updated!",
+  "action_text": "Visit Now",
+  "action_url": "https://t.me/TechLearningforBlinD"
 }
